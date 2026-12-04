@@ -195,6 +195,14 @@ def auditar(archivo: str | Path, recalculado: str | Path | None = None) -> Resul
 
     # columnas del balance por encabezado
     cab = _buscar(bv, r"^item$", "A")
+    if cab is None:
+        # Hoja BALANCE con estructura de un formato externo (p. ej. formatos oficiales del cliente):
+        # no tiene el encabezado "ITEM" en la columna A del balance R&C, así que las reglas R1+ no aplican.
+        res.add("ADVERTENCIA", "R1 Balance", "BALANCE", "-",
+                "La hoja BALANCE no sigue la estructura del balance R&C (sin 'ITEM' en la columna A); "
+                "se omiten las reglas de balance, APU y memorias.",
+                "Revisar manualmente los totales del formato externo.")
+        return res
     cols = {}
     for c in bv[cab.row]:
         t = norm(c.value)
