@@ -46,6 +46,27 @@ Las plantillas Excel con fórmulas vivas están en `plantillas/` y la descripci�
 
 Equipos, materiales y transportes: `datos/arkcrow.sqlite` (tabla `insumos`).
 
+## Profesional encargado por contrato (2026)
+Fuente: tabla enviada por el usuario el 04/12/2026. El encargado de cada contrato es quien firma como residente / quien diligencia los formatos. **El usuario (Arq. Cristian Cuervo) no va en las firmas de estos formatos.**
+
+| Profesional | Contrato | N° contrato | Empresa |
+|---|---|---|---|
+| Arq. Sergio Arévalo | 2026 - Aud. Cúcuta | CMM-2026-000124 | BERPA |
+| Arq. Nicolás Hernández | 2026 - Aud. Garagoa | CMM-2026-000127 | LUC |
+| Ing. Sebastian Fornaris | 2026 - Aud. Líbano | CMM-2026-000143 | SAF |
+| Arq. Sergio Arévalo | 2026 - Coworking | CMM-2026-000074 | BERPA |
+| Arq. Nilson Vanegas | 2026 - Cubierta Líbano | CMM-2026-000158 | LUC |
+| Arq. Sergio Arévalo | 2026 - Enfermerías | CMM-2026-000132 | BERPA |
+| Arq. Sergio Esquivel | 2026 - Fachadas | CMM-2026-000050 | RYC |
+| Arq. Karen Jiménez | 2026 - Incendios | CMM-2026-000042 | RYC |
+| Arq. Sergio Esquivel | 2026 - Luces emergencia | CMM-2026-000087 | RYC |
+| Arq. Karen Jiménez | 2026 - Mant. aires | CMM-2026-000076 | RYC |
+| Arq. Sergio Arévalo | 2026 - Mant. luces emerg. | CMM-2026-000027 | BERPA |
+| Arq. Nicolás Hernández | 2026 - Paisajismo Corozal | CMM-2026-000163 | LUC |
+| Ing. Sebastian Fornaris | 2026 - Postes exterior (iluminación Corozal) | CMM-2026-000131 | SAF |
+| Arq. María Paula | 2026 - Salas lactancia | CMM-2026-000157 | SAF |
+| Arq. Sergio Arévalo | 2026 - Salas lectura | CMM-2026-000150 | BERPA |
+
 ## Contactos de trabajo
 - **Arq. Sergio Arévalo:** Subdirección de Proyectos (supervisor en la prueba técnica).
 - *(Agregar aquí contactos de obra, interventoría y proveedores. Solo nombre, cargo y canal de trabajo; nunca documentos de identidad.)*
