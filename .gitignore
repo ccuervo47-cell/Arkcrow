@@ -9,6 +9,7 @@ modelos/
 ~$*
 proyectos/*/fotos/
 proyectos/zz-*/
+conocimiento/obras/zz-*/
 .claude/settings.local.json
 .venv/
 .env
